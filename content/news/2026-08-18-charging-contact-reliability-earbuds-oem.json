@@ -6,7 +6,7 @@
   "h1": "Earbuds charging contact reliability: OEM/ODM questions for case alignment, spring pins and factory testing",
   "eyebrow": "Enterprise News / Charging Contacts / Factory Testing",
   "heroImage": "/assets/images/product-hero.png",
-  "heroAlt": "Earbuds charging contact spring pins case alignment private label OEM ODM guide by iSoud",
+  "heroAlt": "Wireless earbuds and charging case for an OEM sample review",
   "summary": "An earbud can have a capable charging case and still fail to charge consistently if the contacts do not meet with the intended position and pressure. Spring-pin travel, magnetic alignment, ear tip or ear-fin interference, contact cleanliness, shell tolerances and end-of-line checks all influence the result. This iSoud guide helps private label buyers convert charging reliability into practical OEM/ODM questions.",
   "datePublished": "2026-08-18",
   "sections": [
@@ -40,14 +40,47 @@
         "Check left-only, right-only and two-earbud charging indication.",
         "Verify that the lid closes without forcing the earbuds onto the pins.",
         "Inspect pin return movement and contact-pad marks after repeated cycles.",
-        "Include clean-contact and controlled-contamination comparisons in troubleshooting samples."
+        "For contamination troubleshooting, agree the material, method and recovery check with the engineering team before testing separate samples."
+      ]
+    },
+    {
+      "title": "A sample acceptance checklist before production approval",
+      "body": [
+        "Use this proposed review sheet to agree a model-specific acceptance plan with your supplier. It is a buyer checklist, not a claim that a particular iSoud model has passed these checks. Agree sample quantity, docking cycle count, observation time and pass/fail limits before testing; there is no universal acceptance number for every design.",
+        "A useful failure record is: sample ID; configuration revision; left or right side; accessory size; insertion attempt; expected indication; observed result; reproduction steps; corrective action; retest result. Changes to shell finish, magnets, contacts or accessories should trigger a review of the affected checks."
+      ],
+      "table": [
+        [
+          "Review item",
+          "Configuration and evidence to record"
+        ],
+        [
+          "Identify the samples",
+          "Record sample IDs, earbud and case revision, firmware, supplied tips or fins, finish and charger configuration. Keep photos of the approved set."
+        ],
+        [
+          "Confirm charge start",
+          "Record left-only, right-only and both-earbud results, including the agreed indicator behavior and time to recognize charging. An LED alone does not establish charging current; agree how electrical charging will be confirmed."
+        ],
+        [
+          "Review seating and accessories",
+          "Try natural insertion angles with each approved accessory size. Record incomplete seating, forced lid closure or different results between left and right."
+        ],
+        [
+          "Repeat and log exceptions",
+          "Use the agreed number of docking cycles on the agreed samples. Log each missed charge start, sample ID and reproduction steps; preserve the original result before any adjustment."
+        ],
+        [
+          "Close the approval loop",
+          "Link failures to a corrective action and a repeat check on the revised configuration. Record who accepted the result, the date and any open conditions before production approval."
+        ]
       ]
     },
     {
       "title": "Private label instructions should explain contact care clearly",
       "body": [
         "The quick-start guide can show correct case placement, indicator behavior and a conservative dry-cleaning method approved for the selected product. Packaging diagrams should match the actual ear tip and ear-fin configuration so that users do not install an accessory in a way that prevents docking.",
-        "Useful sourcing phrases include earbuds charging contact manufacturer, TWS charging case spring pin factory, private label earbuds charging test, earbud case alignment OEM, charging contact contamination test, custom color charging case and OEM/ODM earbuds docking reliability."
+        "Before artwork approval, ask the factory to demonstrate the instructions on the selected sample: placement, left and right charging indication, accessory fit and the approved contact-care method. Keep the demonstrated configuration with the signed sample record."
       ]
     },
     {
@@ -57,6 +90,11 @@
         "Send Lisa Li the target earbuds shape, preferred case style, ear tip or ear-fin set, quantity, color direction, indicator expectations and any reference failure pattern. iSoud can help organize a suitable sample review and clarify which requests fit an existing model or require deeper OEM/ODM work."
       ],
       "featureLinks": [
+        [
+          "/engineering/",
+          "Plan an engineering sample review",
+          "Connect case fit, acoustic requirements and sample approval with an OEM/ODM development discussion."
+        ],
         [
           "https://support.sennheiser-hearing.com/hc/en-us/articles/37614112756381-True-Wireless-Charge-Troubleshooting",
           "Sennheiser charging troubleshooting reference",
@@ -73,9 +111,9 @@
           "First-party connector guidance covering working travel, spring force, mating surfaces and alignment."
         ],
         [
-          "/fr/contact/#inquiry",
+          "/contact/#inquiry",
           "Contact iSoud",
-          "Send charging-case alignment, accessories, custom color and private label requirements to Lisa Li."
+          "Send the model, case revision, accessory set and observed charging issue to Lisa Li for a sample-review discussion."
         ],
         [
           "https://isoud.en.alibaba.com/",
@@ -95,6 +133,10 @@
       "They can affect how an earbud seats in some case designs, so the largest approved accessories should be included in the final docking and charging review."
     ],
     [
+      "What should a charging-case sample approval record contain?",
+      "Record sample IDs, hardware and firmware revisions, approved accessories, agreed test conditions and limits, left/right results, exceptions, corrective actions and retest approval. Agree counts and acceptance limits for the selected model rather than assuming a universal docking-cycle requirement."
+    ],
+    [
       "Does gold-colored contact plating prevent all charging problems?",
       "No. Contact performance also depends on cleanliness, alignment, spring travel, pressure, shell tolerances and the complete docking design."
     ],
@@ -102,5 +144,6 @@
       "Can iSoud support private label charging-case testing?",
       "iSoud can discuss suitable models, case fit, accessory compatibility, custom color, packaging, instructions and production-intent sample checks for OEM/ODM projects."
     ]
-  ]
+  ],
+  "dateModified": "2026-11-16"
 }
