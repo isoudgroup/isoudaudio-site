@@ -44,3 +44,14 @@ const specialistCategories={"en":["Communication","Electronic earmuffs"],"fr":["
 for(const [l,c] of Object.entries(copy))c.categories.push(...specialistCategories[l]);
 
 for(const [l,c] of Object.entries(copy)) c.categories[7]=catalogCopy[l].neck;
+
+Object.assign(copy.en, {
+  hero: ['Headphone OEM & ODM', 'for independent brands'],
+  sub: 'Develop over-ear, open-ear or sports audio for your brand. Start with your target market, product direction and expected quantity per model.',
+  intro: 'From a reference platform to a production brief',
+  introText: 'iSoud works with independent audio, sports and lifestyle brands. We typically focus on projects targeting 1,000–5,000 units per model per order. Share your use case and the changes you want to validate in a sample.',
+  servicesTitle: 'Custom headphone OEM and ODM options',
+  engineeringTitle: 'Headphone product development and sample validation',
+  factoryTitle: 'Headphone manufacturing and quality control in Dongguan',
+  factoryBody: 'See the iSoud production and testing areas in the factory tour. When comparing factories, ask for the inspection criteria and sample records that apply to your exact product configuration.',
+});

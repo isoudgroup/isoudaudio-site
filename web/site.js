@@ -260,137 +260,63 @@
 
     const form = document.getElementById('project-form');
     if (!form) return;
-    const language = (root.lang || 'en').toLowerCase().split('-')[0];
-    const defaults = {
-      fallback: 'Direct web delivery is not connected in this preview. Open your email application with the completed brief, or contact us through Alibaba. No inquiry has been sent.',
-      success: 'The mail service accepted your inquiry. This is not confirmation of inbox receipt.',
-      error: 'Your inquiry could not be sent. Your entries have been preserved. You can open an email instead.',
-      sending: 'Sending…',
-      fields: ['Name', 'Email', 'Company', 'Country / market', 'Product / platform', 'Quantity', 'Project brief']
-    };
-    let translations = {};
-    try {
-      const parsed = JSON.parse(document.getElementById('form-messages')?.textContent || '{}');
-      if (parsed && typeof parsed === 'object') translations = parsed[language] || parsed;
-    } catch { /* Native labels and the safe English messages remain usable. */ }
-    const messages = { ...defaults, ...translations };
-    const status = form.querySelector('#form-status, .form-status, [data-form-status]') || document.createElement('p');
-    if (!status.isConnected) { status.className = 'form-status'; form.append(status); }
-    status.id ||= 'form-status';
-    status.setAttribute('role', 'status');
-    status.setAttribute('aria-live', 'polite');
-    status.setAttribute('aria-atomic', 'true');
-    status.tabIndex = -1;
-    const announce = (message, failed = false) => {
-      status.setAttribute('role', failed ? 'alert' : 'status');
-      status.textContent = message;
-    };
-    const names = ['name', 'email', 'company', 'country', 'product', 'quantity', 'message'];
-    const field = (name) => form.elements.namedItem(name);
-    [...form.elements].forEach((element) => {
-      if ('required' in element) element.required = ['name', 'email'].includes(element.name);
-    });
-    if (field('email')) { field('email').type = 'email'; field('email').maxLength = 160; }
-    const model = (params.get('product') || params.get('model') || '').trim().slice(0, 120);
-    const product = field('product');
-    if (model && product && !product.value) {
-      if (product.tagName !== 'SELECT' || [...product.options].some((option) => option.value === model)) product.value = model;
+    const byId = id => document.getElementById(id);
+    const messages = JSON.parse(byId('form-messages').textContent);
+    const recipient = 'lisa_li@rawisoud.com';
+    const panel = byId('email-draft');
+    const body = byId('draft-body');
+    const status = byId('form-status');
+    let fullDraft = '';
+    const model = params.get('product') || params.get('model');
+    if (model) form.elements.product.value = model.trim().slice(0, 120);
+
+    function invalidate() {
+      panel.hidden = true;
+      status.textContent = '';
+      body.value = '';
+      byId('email-brief').removeAttribute('href');
+      byId('brief-whatsapp').removeAttribute('href');
     }
-    const startedAt = Date.now();
-    const emailLink = document.getElementById('email-brief');
-    let recipient = emailLink?.dataset.email || emailLink?.getAttribute('href')?.match(/^mailto:([^?]+)/i)?.[1] || 'lisa_li@rawisoud.com';
-    if (!/^[^\s@?&#\r\n]+@[^\s@?&#\r\n]+\.[^\s@?&#\r\n]+$/.test(recipient)) recipient = 'lisa_li@rawisoud.com';
-    const updateEmail = () => {
-      if (!emailLink) return;
-      const body = names.map((name, index) => {
-        const value = String(field(name)?.value || '').trim();
-        return value ? `${messages.fields?.[index] || defaults.fields[index]}: ${value}` : '';
-      }).filter(Boolean);
-      body.push('', `isoudaudio.com${window.location.pathname}`, `Entry page: ${attribution.sourcePath}`, `Language: ${language}`);
-      const subject = String(messages.subject || 'iSoud audio project inquiry').replace(/[\r\n]/g, ' ').slice(0, 140);
-      emailLink.setAttribute('href', `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.join('\n'))}`);
-    };
-    form.addEventListener('input', (event) => {
-      event.target.setCustomValidity?.('');
-      updateEmail();
-    });
-    form.addEventListener('change', updateEmail);
-    emailLink?.addEventListener('click', updateEmail);
-    updateEmail();
-    const production = window.location.protocol === 'https:' && ['isoudaudio.com', 'www.isoudaudio.com'].includes(window.location.hostname);
-    let webDelivery = null;
-    if (production) {
-      fetch('/api/inquiry', {headers:{Accept:'application/json'},credentials:'same-origin',signal:typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(6000) : undefined})
-        .then(response => response.ok ? response.json() : null)
-        .then(result => {
-          if (typeof result?.available !== 'boolean') return;
-          webDelivery = result.available;
-          if (webDelivery) return;
-          // Offer a working, explicitly labelled contact route before submission.
-          const submit = form.querySelector('button[type="submit"]');
-          if (submit) submit.hidden = true;
-          if (emailLink) {emailLink.classList.remove('text-link');emailLink.classList.add('btn');}
-          announce(messages.unavailable);
-        })
-        .catch(() => { /* Unknown status: the submit endpoint still handles errors. */ });
-    }
-    let pending = false;
-    form.addEventListener('submit', async (event) => {
+    form.addEventListener('input', invalidate);
+    form.addEventListener('change', invalidate);
+    form.addEventListener('submit', event => {
       event.preventDefault();
-      if (pending) return;
-      for (const name of ['name', 'email']) {
-        const input = field(name);
-        if (input) input.value = input.value.trim();
-      }
-      if (!form.reportValidity()) return;
-      updateEmail();
-      if (production && webDelivery === false) { announce(messages.unavailable); return; }
-      if (!production || form.dataset.preview === 'true' || root.dataset.preview === 'true') {
-        announce(messages.fallback);
-        return;
-      }
-      const data = new FormData(form);
-      data.set('language', language);
-      data.set('startedAt', String(startedAt));
-      data.set('sourcePath', attribution.sourcePath);
-      data.set('inquiryPath', window.location.pathname);
-      data.set('referrerHost', attribution.referrerHost || '');
-      campaignKeys.forEach((key) => {
-        const value = attribution[key];
-        if (value && /^[a-zA-Z0-9 _./-]{1,100}$/.test(value)) data.set(key, value);
-      });
-      const submit = event.submitter || form.querySelector('button[type="submit"], input[type="submit"], button:not([type])');
-      const originalNodes = submit ? [...submit.childNodes] : [];
-      const originalValue = submit?.value;
-      const wasDisabled = Boolean(submit?.disabled);
-      pending = true;
-      form.setAttribute('aria-busy', 'true');
-      if (submit) {
-        submit.disabled = true;
-        if (submit.tagName === 'INPUT') submit.value = messages.sending;
-        else submit.textContent = messages.sending;
-      }
-      announce(messages.sending);
-      const controller = new AbortController();
-      const timeout = window.setTimeout(() => controller.abort(), 20000);
+      for (const field of form.querySelectorAll('input, textarea')) field.value = field.value.trim();
+      if (!form.reportValidity()) { invalidate(); return; }
+      const get = name => form.elements.namedItem(name).value;
+      const subject = 'iSoud OEM project: ' + get('product') + ' | ' + get('company');
+      const lines = ['Hello Lisa,', '', 'I would like to discuss the following project with iSoud.', '',
+        'Brand / company: ' + get('company'), 'Product / platform: ' + get('product'),
+        'Estimated units per model: ' + get('quantity')];
+      if (get('country')) lines.push('Target market: ' + get('country'));
+      lines.push('', get('message'), '', 'Best regards,', get('name') || get('company'));
+      if (get('email')) lines.push('Reply email: ' + get('email'));
+      lines.push('', 'Website entry: isoudaudio.com' + attribution.sourcePath);
+      body.value = lines.join('\n');
+      fullDraft = 'To: ' + recipient + '\nSubject: ' + subject + '\n\n' + body.value;
+      byId('draft-address').textContent = recipient;
+      byId('draft-subject').textContent = subject;
+      byId('email-brief').href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
+      const chat = 'Hello Lisa, I am contacting you from ' + get('company') + ' about ' + get('product') + ' (' + get('quantity') + ' units per model).';
+      byId('brief-whatsapp').href = 'https://wa.me/85264668976?text=' + encodeURIComponent(chat);
+      panel.hidden = false;
+      byId('draft-heading').focus();
+    });
+    byId('copy-draft').addEventListener('click', async () => {
+      const full = fullDraft;
       try {
-        const response = await fetch('/api/inquiry', { method: 'POST', body: data, credentials: 'same-origin', headers: { Accept: 'application/json' }, signal: controller.signal });
-        const result = await response.json();
-        if (!response.ok || result?.success !== true) throw new Error('inquiry-not-accepted');
-        announce(messages.success);
+        await navigator.clipboard.writeText(full);
+        status.textContent = messages.copied;
       } catch {
-        announce(messages.error, true);
-      } finally {
-        window.clearTimeout(timeout);
-        pending = false;
-        form.removeAttribute('aria-busy');
-        if (submit) {
-          submit.disabled = wasDisabled;
-          if (submit.tagName === 'INPUT') submit.value = originalValue;
-          else submit.replaceChildren(...originalNodes);
-        }
+        // Keep the complete email selectable on browsers without clipboard access.
+        body.value = full;
+        body.focus();
+        body.select();
+        status.textContent = messages.manual;
       }
     });
+    form.hidden = false;
+
   };
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });

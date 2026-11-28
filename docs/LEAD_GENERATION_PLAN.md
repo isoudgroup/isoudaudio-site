@@ -21,3 +21,9 @@ Operations, source-material provenance and release logs are maintained in the pa
 ## Authorized 60-day maintenance cycle
 
 User-approved 2026-10-24 through 2026-12-22, Asia/Shanghai: Tuesday 10:00 search/indexing diagnosis; Friday 10:00 evidence-led existing-page improvement or one useful English article (maximum six new articles per cycle). Use ../tasks/SEO_60_DAY_PLAN.md and ../tasks/seo-60-day-state.json. Incremental verified publication is authorized; social posts remain drafts. End with the December 22 review; do not renew automatically. Lisa WhatsApp: https://wa.me/85264668976; phone: +86 13423315338.
+
+## First four weeks after the email-brief launch
+
+Lisa records one anonymous row per new conversation in an internal copy of qualified-lead-review.csv. Count a conversation once, even when it moves from WhatsApp to email. Leave unknown sources blank. A qualified project has an identifiable brand or buyer and a concrete product requirement for follow-up. Ask for missing details before classifying a vague message. Reserve suspected fraud for a specific signal such as a request for an unrelated payment. Keep personal contact details, message bodies and attachments out of the log.
+
+Each week compare inquiries received, qualified projects, quote discussions and sample discussions by channel. Report raw counts alongside qualified shares. Generating or copying a draft and opening a mail application do not confirm receipt. Lisa's inbox and actual conversations supply the counts. Compare Google Search Console buyer queries separately. Attribute a conversation to organic search only when there is evidence of that source.

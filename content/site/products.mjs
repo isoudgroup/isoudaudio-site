@@ -8,7 +8,7 @@ export const products = [
     "category": 0,
     "image": "isoud-sy-t7-custom-over-ear-headphones",
     "titles": {
-      "en": "Over-ear, open to your ideas.",
+      "en": "S-OH-001 wireless over-ear headphones",
       "fr": "Un casque ouvert à vos idées.",
       "es": "Auriculares para tus ideas.",
       "pt": "Um fone para suas ideias.",
@@ -17,7 +17,7 @@ export const products = [
       "zh": "头戴式，让想法拥有轮廓。"
     },
     "description": {
-      "en": "A wireless over-ear reference platform with an adjustable headband and cushioned earcups. Discuss the final materials, sound target and brand presentation before sample approval.",
+      "en": "A wireless over-ear reference platform with an adjustable headband and cushioned earcups. For a branded sample, share a reference for sound, the intended wearing time and your finish requirements. Compare headband pressure and earcup fit at the first review.",
       "fr": "Une plateforme circum-aurale sans fil avec arceau réglable et coussinets. Validez matériaux, son et identité avant l’approbation des échantillons.",
       "es": "Plataforma inalámbrica de diadema ajustable con almohadillas. Define materiales, sonido e identidad antes de aprobar la muestra.",
       "pt": "Plataforma sem fio com arco ajustável e almofadas. Defina materiais, som e identidade antes de aprovar a amostra.",
@@ -35,7 +35,7 @@ export const products = [
     "category": 2,
     "image": "isoud-g1-open-ear-sport-headphone-platform",
     "titles": {
-      "en": "Designed around movement.",
+      "en": "S-SP-001 open-ear sports headphones",
       "fr": "Pensé autour du mouvement.",
       "es": "Una dirección para el movimiento.",
       "pt": "Uma direção para o movimento.",
@@ -44,7 +44,7 @@ export const products = [
       "zh": "围绕运动，探索佩戴。"
     },
     "description": {
-      "en": "An open-ear sports reference with a wraparound neckband. Start with wearing fit, control layout and your intended use. Acoustic mechanism and protection claims require sample and test confirmation.",
+      "en": "An open-ear sports reference with a wraparound neckband. Describe the activity and eyewear your customers use. Check fit during movement and whether the controls are easy to reach. Confirm the acoustic mechanism and any protection claims for the sample configuration.",
       "fr": "Référence sportive ouverte avec tour de nuque. Commencez par le confort, les commandes et l’usage. Technologie acoustique et protection doivent être vérifiées.",
       "es": "Referencia deportiva abierta con banda posterior. Evalúa ajuste, controles y uso. El mecanismo acústico y la protección requieren verificación.",
       "pt": "Referência esportiva aberta com arco traseiro. Avalie ajuste, controles e uso. Mecanismo acústico e proteção exigem verificação.",
@@ -62,7 +62,7 @@ export const products = [
     "featured": true,
     "image": "isoud-m162-clip-ear-open-ear-earbuds",
     "titles": {
-      "en": "A sculptural take on clip-ear.",
+      "en": "S-OE-001 clip-ear open-ear earbuds",
       "fr": "Une forme sculptée à clipser.",
       "es": "Una forma escultural de clip.",
       "pt": "Uma forma escultural de encaixe.",
@@ -71,7 +71,7 @@ export const products = [
       "zh": "以流畅造型，探索耳夹体验。"
     },
     "description": {
-      "en": "A clip-ear reference combining rounded metallic-look housings, ribbed flexible bridges and a compact charging case. Review fit and finish on physical samples; electronics and display options depend on the selected version.",
+      "en": "A clip-ear reference combining rounded metallic-look housings, ribbed flexible bridges and a compact charging case. On the first sample, check clip pressure and how each earbud seats in the charging case. Confirm electronics and display options for the selected version before approval.",
       "fr": "Référence à clip avec coques arrondies d’aspect métallique, ponts souples nervurés et boîtier compact. Vérifiez confort et finition sur échantillon ; les options dépendent de la version.",
       "es": "Referencia de clip con carcasas redondeadas de aspecto metálico, puentes flexibles y estuche compacto. Revisa muestras; las opciones dependen de la versión.",
       "pt": "Referência de encaixe com carcaças arredondadas de aspecto metálico, pontes flexíveis e estojo compacto. Avalie amostras; as opções dependem da versão.",
