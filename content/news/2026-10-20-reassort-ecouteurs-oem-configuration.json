@@ -44,8 +44,26 @@
         "Approuvé : nom du décideur, date, version et éventuelles réserves."
       ],
       "featureLinks": [
-        ["/fr/actualites/packaging-personnalise-ecouteurs-b2b/", "Valider une nouvelle version de packaging", "Distinguer BAT, boîte physique et ensemble produit-accessoires."],
-        ["/fr/actualites/brief-usine-ecouteurs-oem-odm/", "Compléter le brief de devis", "Reprendre les quantités et options à confirmer pour votre nouveau lot."]
+        [
+          "/fr/actualites/packaging-personnalise-ecouteurs-b2b/",
+          "Valider une nouvelle version de packaging",
+          "Distinguer BAT, boîte physique et ensemble produit-accessoires."
+        ],
+        [
+          "/fr/actualites/brief-usine-ecouteurs-oem-odm/",
+          "Compléter le brief de devis",
+          "Reprendre les quantités et options à confirmer pour votre nouveau lot."
+        ],
+        [
+          "/fr/actualites/low-moq-earbuds-logo-custom/",
+          "Vérifier le minimum par variante",
+          "Recalculer les volumes si une couleur change."
+        ],
+        [
+          "/fr/actualites/ecouteurs-open-ear-tendance/",
+          "Reprendre les essais de maintien",
+          "Contrôler le port après un changement de forme."
+        ]
       ]
     },
     {

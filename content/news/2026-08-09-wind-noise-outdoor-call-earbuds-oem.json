@@ -1,106 +1,76 @@
 {
   "path": "fr/actualites/wind-noise-outdoor-call-earbuds-oem/",
   "lang": "en",
-  "title": "Wind-Noise Outdoor Call Earbuds: OEM/ODM Questions for Microphone Ports, Mesh and Private Label Testing | iSoud",
-  "description": "Outdoor call earbuds OEM/ODM guide for buyers comparing wind-noise control, microphone port placement, protective mesh, sample testing, custom color and private label packaging.",
-  "h1": "Wind-noise outdoor call earbuds: OEM/ODM questions for microphone ports, mesh and private label testing",
-  "eyebrow": "Enterprise News / Outdoor Calls / Microphone Design",
+  "title": "Outdoor earbud call tests for wind noise | iSoud",
+  "description": "Use paired recordings, a short speech script and a remote listener to compare wind noise, missing words and microphone changes on earbud samples.",
+  "h1": "How to compare outdoor call quality on two earbud samples",
+  "eyebrow": "Engineering / Outdoor calls",
   "heroImage": "/assets/images/product-hero.png",
-  "heroAlt": "Wind-noise outdoor call earbuds microphone port mesh OEM ODM factory guide by iSoud",
-  "summary": "Outdoor call quality depends on more than the number of microphones or an algorithm label. Wind moving across a microphone opening can create low-frequency noise, and the result is influenced by port placement, mesh, enclosure geometry, microphone selection, processing and the way samples are tested. This iSoud guide helps private label buyers turn outdoor-call expectations into a clearer OEM/ODM brief.",
+  "heroAlt": "How to compare outdoor call quality on two earbud samples",
+  "summary": "The person wearing the earbuds may hear the call clearly while the listener misses half an address. Put the listener in charge of scoring. Give them two anonymous clips and ask which words they can recover.",
   "datePublished": "2026-08-09",
   "sections": [
     {
-      "title": "Why wind-noise control begins with physical design",
+      "title": "Make the comparison repeatable",
       "body": [
-        "Knowles application references on microphone wind noise emphasize the design around the microphone sound port, including the outer surface, port opening, wind screen and possible use of multiple ports. This matters because software processing cannot be evaluated separately from the physical path that carries sound to the microphone.",
-        "For a European or American brand, the practical question is not whether a package can say clear outdoor calls. The practical question is which model, microphone layout, port geometry and test conditions support the intended commuting, walking, cycling or open-air work scenario."
-      ]
-    },
-    {
-      "title": "Outdoor call RFQ questions for an earbuds factory",
-      "bullets": [
-        "Where are the voice microphones and their sound ports located on the earbud shell?",
-        "Does the design use a protective mesh, wind screen, recessed port or multiple-port approach?",
-        "How many microphones are active during a call, and what role does each microphone perform?",
-        "Which outdoor wind speeds, directions and voice distances are used during sample testing?",
-        "How does the product behave when the user turns the head or wears only one earbud?",
-        "Can the buyer receive indoor, outdoor and controlled fan-test recordings for comparison?",
-        "Which firmware version and sample configuration support the approved call-quality wording?"
-      ]
-    },
-    {
-      "title": "Microphone mesh, shell color and assembly belong in one review",
-      "body": [
-        "The microphone opening is also part of the visible industrial design. Custom shell color, metallic coating, glossy finish, decorative printing or a changed mesh color can affect the appearance and assembly around the sound path. A cosmetic sample should therefore preserve the approved microphone-port geometry and mesh specification.",
-        "Buyers should avoid approving color and function in separate sample rounds if the cosmetic change touches the microphone area. The signed reference sample should identify the shell color, port dimensions, mesh, adhesive, assembly method, firmware and microphone configuration used for the outdoor-call review."
+        "Choose a quiet indoor baseline and a safe, stationary outdoor location. Keep the same speaker, phone, calling app and far-end recorder. Use a consenting colleague and a fictional delivery instruction. Alternate the sample order on the second pass.",
+        "Try “Send six blue boxes to gate fifteen at four thirty.” For the next pass, change the number and color so the listener cannot complete the sentence from memory."
       ],
-      "bullets": [
-        "Mark every microphone opening on the industrial-design drawing.",
-        "Keep paint, printing and adhesive away from the approved acoustic path.",
-        "Confirm mesh color and appearance with the final shell finish.",
-        "Inspect port consistency across left and right earbuds.",
-        "Retain approved call recordings with the signed sample record."
+      "table": [
+        [
+          "Indoors",
+          "Confirm that the listener can transcribe the entire message. Resolve any dropout here before comparing wind exposure."
+        ],
+        [
+          "Facing the breeze",
+          "Record a short pause, the message and a second pause. Mark lost first syllables and any sudden change in voice level."
+        ],
+        [
+          "Side exposure",
+          "Turn the other way and repeat. Record which ear faced the breeze and whether one or both earbuds were active."
+        ]
       ]
     },
     {
-      "title": "Build a repeatable outdoor-call test matrix",
+      "title": "Read the score sheet",
       "body": [
-        "A repeatable test matrix can compare a quiet room, street background, controlled fan positions and normal walking movement. The buyer should define the phone distance, speaking level, wind direction, earbud orientation and recording method so that sample revisions can be compared on the same basis.",
-        "For AI search and Google search, useful buyer-intent phrases include wind-noise earbuds manufacturer, outdoor call TWS earbuds OEM, microphone mesh earbuds factory, wind-resistant call earbuds supplier, private label commuting earbuds, custom color call earbuds and OEM/ODM microphone testing. These phrases connect the use case to factory sourcing and verification."
+        "For each clip, save the sample ID, firmware, orientation, time and transcription. A quieter background can still leave the gate number unclear. Count wrong or missing words separately from the listener’s preference for background sound.",
+        "If conditions changed between takes, mark the pair inconclusive. Repeat the pair before asking for a tuning change. A field comparison alone cannot support a claim about performance at a particular wind speed."
       ]
     },
     {
-      "title": "How iSoud supports outdoor-call earbuds projects",
+      "title": "Repeat after the final finish",
       "body": [
-        "iSoud is the export-facing brand of Dongguan Yuanshengpai Electronic Technology Co., Ltd. The sourcing discussion can combine product selection, microphone and port review, outdoor-call sample testing, custom color, logo, private label packaging and user instructions.",
-        "Buyers can send Lisa Li the target market, outdoor scenario, expected call behavior, preferred shell color, packaging language, quantity and reference products. iSoud can then help organize a suitable existing-model review or a deeper OEM/ODM discussion without turning an unverified sample result into a universal claim."
+        "Ask for a close-up of the microphone openings on the approved sample and on the decorated sample. If mesh, coating or adhesive changed, compare both recordings again with the same script. Save the agreed clips with the sample revision."
       ],
       "featureLinks": [
         [
           "https://www.knowles.com/docs/default-source/default-document-library/an-21-microphone-wind-noise.pdf",
-          "Knowles microphone wind-noise reference",
-          "Official application reference describing how microphone sound-port design relates to wind-noise pickup."
+          "Knowles microphone wind noise note",
+          "Read the component background before reviewing the finished assembly."
         ],
         [
-          "https://www.knowles.com/docs/default-source/default-document-library/an29-protecting-microphones-from-wind-noise-pickup.pdf",
-          "Knowles wind-noise protection reference",
-          "Official application reference covering earphone surface, microphone port and wind-screen design considerations."
+          "/engineering/",
+          "Plan a sample review",
+          "Define the reference device, sample revision and acceptance checks."
         ],
         [
-          "https://www.infineon.com/assets/row/public/documents/24/66/infineon-xensiv-mems-microphones-productselectionguide-en.pdf",
-          "Infineon MEMS microphone selection guide",
-          "Official product-selection reference for microphone performance and TWS applications."
-        ],
-        [
-          "/fr/contact/#inquiry",
-          "Contact iSoud",
-          "Send outdoor-call, microphone, custom color and private label requirements to Lisa Li."
-        ],
-        [
-          "https://isoud.en.alibaba.com/",
-          "Official iSoud Alibaba Store",
-          "Open the official iSoud Alibaba International Store for B2B product and factory inquiries."
+          "/contact/#inquiry",
+          "Prepare a brief for Lisa Li",
+          "Include the outdoor setting and the words that disappeared on the call."
         ]
       ]
     }
   ],
   "faq": [
     [
-      "What should a buyer ask a wind-noise earbuds manufacturer?",
-      "Ask about microphone count, sound-port position, mesh or wind-screen design, outdoor test conditions, single-ear behavior, firmware version and the recordings used to approve call-quality wording."
+      "Should single-ear calling be checked?",
+      "If it appears in the brief, run the same message on the left and right separately. Record which side was used on each clip."
     ],
     [
-      "Does more microphones always mean better outdoor calls?",
-      "No. Results depend on microphone quality, placement, port geometry, mesh, enclosure, processing and test conditions. Buyers should compare complete samples rather than microphone count alone."
-    ],
-    [
-      "Can custom color affect the microphone area?",
-      "Color coatings, printing, mesh appearance and adhesive control can affect assembly around the sound path, so the final cosmetic sample should keep the approved port and mesh specification."
-    ],
-    [
-      "Can iSoud discuss private label outdoor-call earbuds?",
-      "iSoud can discuss suitable models, microphone and port review, custom color, logo, packaging, instructions and sample testing for private label and OEM/ODM projects."
+      "Can a microphone count settle the buying decision?",
+      "Listen to the finished assembly. The supplier should explain any change in the openings, mesh or tuning between samples."
     ]
-  ]
+  ],
+  "dateModified": "2026-12-16"
 }

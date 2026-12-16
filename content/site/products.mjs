@@ -138,6 +138,27 @@ export const products = [
     "assetKey": "SY-23"
   },
   {
+    "sampleReview": {
+      "es": {
+        "modified": "2026-12-16",
+        "title": "Cómo evaluar la muestra S-SP-002",
+        "lead": "Prepara una ficha por participante. Anota la versión de la muestra, los accesorios que lleva y en qué momento necesita recolocarse los auriculares.",
+        "rows": [
+          [
+            "Banda posterior",
+            "Pide al participante que gire la cabeza y mire hacia arriba con una camiseta y luego con una chaqueta de cuello alto. Anota si el cuello empuja la banda y desplaza los módulos."
+          ],
+          [
+            "Patillas de las gafas",
+            "Repite el mismo recorrido a pie con gafas y sin ellas. Marca en un dibujo dónde aparece presión y en qué lado cambia la posición del auricular."
+          ],
+          [
+            "Botones físicos",
+            "Acuerda qué debe hacer cada pulsación. Pide al participante que pause la música y atienda una llamada sin mirar los botones. Registra los errores y comprueba si las instrucciones permiten corregirlos."
+          ]
+        ]
+      }
+    },
     "model": "S-SP-002",
     "slug": "ys032-hd-open-ear-sports-headphones",
     "category": 2,
@@ -146,7 +167,7 @@ export const products = [
     "titles": {
       "en": "Form follows movement.",
       "fr": "La forme suit le mouvement.",
-      "es": "La forma sigue al movimiento.",
+      "es": "Auriculares deportivos abiertos S-SP-002",
       "pt": "A forma acompanha o movimento.",
       "ru": "Форма для движения.",
       "ar": "شكل يواكب الحركة.",
@@ -155,7 +176,7 @@ export const products = [
     "description": {
       "en": "An open-ear sports reference with a flexible rear band, compact sound modules and physical controls. Evaluate stability, comfort and your intended sports use before confirming the configuration.",
       "fr": "Référence sportive ouverte à arceau arrière souple, modules compacts et commandes physiques. Évaluez stabilité, confort et usage avant de fixer la configuration.",
-      "es": "Referencia deportiva abierta con banda posterior flexible, módulos compactos y controles físicos. Evalúa estabilidad, comodidad y uso antes de definir la configuración.",
+      "es": "Los S-SP-002 combinan una banda posterior flexible con botones físicos. Para elegir una configuración de marca propia, prueba el ajuste con las gafas y la ropa que utiliza tu público.",
       "pt": "Referência esportiva aberta com arco traseiro flexível, módulos compactos e controles físicos. Avalie estabilidade, conforto e uso antes de definir a configuração.",
       "ru": "Открытый спортивный референс с гибкой затылочной дужкой, компактными модулями и кнопками. Оцените фиксацию и комфорт до выбора конфигурации.",
       "ar": "مرجع رياضي مفتوح بعصابة خلفية مرنة ووحدات مدمجة وأزرار فعلية. قيّم الثبات والراحة والاستخدام قبل تأكيد التكوين.",

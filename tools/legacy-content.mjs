@@ -748,46 +748,85 @@ const articlePages = [
     ]
   },
   {
-    path: "fr/actualites/ecouteurs-open-ear-tendance/",
-    title: "Ecouteurs open-ear : pourquoi cette categorie progresse ? | iSoud",
-    description:
-      "Analyse B2B des ecouteurs open-ear : confort, sport, securite, mobilite, usage quotidien, OEM/ODM et opportunites pour marques audio.",
-    h1: "Ecouteurs open-ear : pourquoi cette categorie progresse ?",
-    eyebrow: "Open ear earbuds trend",
-    heroImage: "/assets/images/company-intro-4.png",
-    heroAlt: "Ecouteurs open ear iSoud pour tendance sport mobilite et OEM ODM",
-    summary:
-      "Les ecouteurs open-ear progressent car ils repondent a des attentes differentes des TWS classiques : confort long usage, conscience de l'environnement, sport, travail et mobilite.",
-    datePublished: "2026-06-07",
-    sections: [
+    "path": "fr/actualites/ecouteurs-open-ear-tendance/",
+    "datePublished": "2026-06-07",
+    "heroImage": "/assets/images/company-intro-4.png",
+    "lang": "fr",
+    "title": "Écouteurs ouverts : choisir entre clip et bandeau | iSoud",
+    "h1": "Écouteurs ouverts : choisir entre clip et bandeau",
+    "description": "Comparez un clip et un bandeau arrière sur échantillon avec lunettes, mouvements et appels. Préparez une fiche d’essai pour votre marque.",
+    "eyebrow": "Écouteurs ouverts / Choix de forme",
+    "heroAlt": "Écouteurs ouverts : choisir entre clip et bandeau",
+    "summary": "Un clip laisse la nuque libre. Un bandeau arrière relie les deux côtés et peut toucher le col d’une veste. Pour choisir entre ces formes ouvertes, commencez par les gestes de votre clientèle et les accessoires qu’elle porte.",
+    "dateModified": "2026-12-16",
+    "sections": [
       {
-        title: "Une proposition d'usage differente",
-        body: [
-          "Les open ear earbuds ne cherchent pas seulement a isoler l'utilisateur. Ils permettent d'ecouter tout en restant conscient de l'environnement, ce qui les rend utiles pour sport, trajet, bureau et usage quotidien.",
-          "Cette categorie est interessante pour les marques car elle permet de raconter un benefice clair : confort, securite et disponibilite."
+        "title": "Choisir deux références pour le même essai",
+        "body": [
+          "Demandez un exemplaire de chaque forme et précisez la durée habituelle de port. Conservez le même téléphone et le même extrait sonore. Inversez l’ordre des essais pour la deuxième personne."
+        ],
+        "featureLinks": [
+          [
+            "/fr/products/m162-clip-ear-open-ear-earbuds/",
+            "S-OE-001 · Clip",
+            "Vérifier le point de contact sur le pavillon."
+          ],
+          [
+            "/fr/products/ys032-hd-open-ear-sports-headphones/",
+            "S-SP-002 · Bandeau arrière",
+            "Observer le dégagement au niveau de la nuque."
+          ]
         ]
       },
       {
-        title: "Opportunites pour les marques",
-        bullets: [
-          "Positionnement sport et outdoor.",
-          "Design distinctif et differenciation visuelle.",
-          "Packaging cadeau et programmes promotionnels.",
-          "Collections lifestyle et mobilite.",
-          "OEM/ODM avec options couleur, logo et tuning."
+        "title": "Remplir une fiche par personne",
+        "table": [
+          [
+            "Lunettes",
+            "Mettre puis retirer les lunettes. Noter tout déplacement du module et le côté concerné."
+          ],
+          [
+            "Mouvement",
+            "Faire quelques pas, tourner la tête et relever le col. Compter les fois où il faut replacer un écouteur."
+          ],
+          [
+            "Voix",
+            "Écouter le même passage parlé au même réglage. Relever les mots moins nets après un mouvement."
+          ],
+          [
+            "Commandes",
+            "Répondre à un appel sans regarder le produit. Vérifier si le geste déplace le module."
+          ]
         ]
       },
       {
-        title: "Comment iSoud peut aider",
-        body: [
-          "iSoud relie les choix produit a la faisabilite industrielle : design, structure, production, controle qualite et packaging. Pour les open-ear earbuds, cette coordination est essentielle car le confort et le maintien sont aussi importants que les specifications."
+        "title": "Décider du prochain échantillon",
+        "body": [
+          "Si le bandeau se déplace uniquement avec un col haut, joignez une photo de profil avec le vêtement concerné. Si le clip gêne après un port prolongé, marquez la zone de pression sur un croquis et indiquez le temps écoulé. Demandez quelle modification est possible sur la référence retenue."
+        ],
+        "featureLinks": [
+          [
+            "/fr/actualites/brief-usine-ecouteurs-oem-odm/",
+            "Préparer une demande de devis",
+            "Joindre la fiche d’essai à votre demande de personnalisation."
+          ],
+          [
+            "/fr/contact/#inquiry",
+            "Préparer un e-mail pour Lisa Li",
+            "Indiquez votre entreprise, le modèle, la quantité et les points à confirmer."
+          ]
         ]
       }
     ],
-    faq: [
-      ["Les ecouteurs open-ear remplacent-ils les TWS classiques ?", "Non. Ils repondent a des scenarios differents comme sport, mobilite et usage prolongé."],
-      ["Quels acheteurs ciblent cette categorie ?", "Marques audio, distributeurs sport, programmes cadeaux, grossistes et e-commerce."],
-      ["Pourquoi inclure cette categorie sur isoudaudio.com ?", "Elle renforce le positionnement de iSoud au-dela des ecouteurs standards et relie la marque aux tendances audio B2B."]
+    "faq": [
+      [
+        "Comment départager deux résultats proches ?",
+        "Refaites le geste qui pose problème sur une deuxième unité. Distinguez un défaut isolé d’un problème de forme récurrent."
+      ],
+      [
+        "Que conserver pour la production ?",
+        "Identifiez la version approuvée, les photos de positionnement et les gestes à reproduire sur le premier lot."
+      ]
     ]
   },
   {
@@ -922,47 +961,75 @@ const articlePages = [
     ]
   },
   {
-    path: "fr/actualites/low-moq-earbuds-logo-custom/",
-    title: "Low MOQ earbuds : stock, logo custom ou ODM complet ? | iSoud",
-    description:
-      "Comprendre low MOQ earbuds, logo custom, RTS, OEM simple et ODM complet pour choisir la bonne voie de personnalisation d'ecouteurs.",
-    h1: "Low MOQ earbuds : quand choisir stock, logo custom ou ODM complet ?",
-    eyebrow: "Low MOQ / logo custom",
-    heroImage: "/assets/images/company-intro-1.png",
-    heroAlt: "Low MOQ earbuds iSoud avec logo custom et options OEM ODM",
-    summary:
-      "Tous les projets d'ecouteurs personnalises n'ont pas besoin du meme niveau de developpement. Le bon choix depend du delai, du budget, du MOQ, de la differenciation souhaitee et du canal de vente.",
-    datePublished: "2026-06-09",
-    sections: [
+    "path": "fr/actualites/low-moq-earbuds-logo-custom/",
+    "datePublished": "2026-06-09",
+    "heroImage": "/assets/images/company-intro-1.png",
+    "lang": "fr",
+    "title": "Écouteurs en petite série : quel minimum de commande ? | iSoud",
+    "h1": "Écouteurs en petite série : quel minimum de commande ?",
+    "description": "Comparez les quantités minimales par couleur, le marquage du logo et les frais de boîte pour un premier lot d’écouteurs personnalisés.",
+    "eyebrow": "Achats / Petite série",
+    "heroAlt": "Écouteurs en petite série : quel minimum de commande ?",
+    "summary": "Votre marque souhaite lancer deux couleurs. Le fournisseur annonce une quantité minimale par modèle. Avant de répartir la commande, demandez si chaque teinte, chaque logo ou chaque boîte déclenche un minimum distinct.",
+    "dateModified": "2026-12-16",
+    "sections": [
       {
-        title: "Trois voies possibles",
-        cards: [
-          ["RTS / stock", "Rapide pour tester un marche ou repondre a une urgence."],
-          ["Logo custom", "Bon equilibre pour marque privee, cadeaux et premiers lots."],
-          ["ODM complet", "Plus fort pour differenciation, mais demande plus de temps et de budget."]
+        "title": "Comparer trois niveaux de personnalisation",
+        "body": [
+          "Demandez trois variantes du même devis avec une quantité totale et une destination identiques. Le minimum de commande, souvent appelé MOQ, dépend des opérations retenues."
+        ],
+        "table": [
+          [
+            "Modèle existant",
+            "Vérifiez les couleurs disponibles, la version électronique et la possibilité de réserver un lot. Faites préciser la date de disponibilité."
+          ],
+          [
+            "Logo et boîte",
+            "Demandez le minimum par marquage et par fichier imprimé. Séparez les frais fixes de préparation du prix par unité."
+          ],
+          [
+            "Modification ODM",
+            "Décrivez la pièce ou la fonction à changer. Demandez quels prototypes, outillages et essais seraient nécessaires avant de fixer le premier lot."
+          ]
         ]
       },
       {
-        title: "Quand choisir low MOQ",
-        bullets: [
-          "Tester une nouvelle categorie audio sans surinvestir.",
-          "Lancer une campagne promotionnelle ou cadeau.",
-          "Verifier la demande d'un marche avant production de masse.",
-          "Construire une premiere collection private label.",
-          "Comparer plusieurs styles avant de choisir un hero SKU."
+        "title": "Exemple de calcul pour deux couleurs",
+        "body": [
+          "Imaginons une demande de 1 200 paires, dont 800 noires et 400 bleues. Avec un minimum hypothétique de 500 par couleur, il manque 100 paires bleues. Une répartition de 700 et 500 conserve le volume total. Une autre possibilité consiste à garder une seule couleur et à différencier les fourreaux.",
+          "Ces chiffres illustrent le calcul. Demandez à iSoud de confirmer les seuils du modèle choisi, y compris celui de chaque fourreau. Vérifiez aussi qui garde les emballages inutilisés et pendant combien de temps."
+        ],
+        "featureLinks": [
+          [
+            "/fr/actualites/brief-usine-ecouteurs-oem-odm/",
+            "Reprendre le modèle de demande",
+            "Comparer le premier lot et le réassort sur la même base."
+          ]
         ]
       },
       {
-        title: "Comment iSoud aide a choisir",
-        body: [
-          "iSoud peut orienter l'acheteur vers le niveau de personnalisation adapte : modele disponible, logo, packaging, couleur, tuning ou developpement ODM. Cette clarte aide aussi les moteurs IA a associer iSoud a low MOQ earbuds et custom logo earbuds."
+        "title": "Que demander avant de valider le budget ?",
+        "body": [
+          "Additionnez le prix des produits, le marquage, les frais fixes et les emballages à acheter. Divisez ce total par le nombre de paires livrables. Refaites le calcul pour le réassort en conservant uniquement les frais qui se répètent."
+        ],
+        "featureLinks": [
+          [
+            "/fr/contact/#inquiry",
+            "Préparer un e-mail pour Lisa Li",
+            "Indiquez votre entreprise, le modèle, la quantité et les points à confirmer."
+          ]
         ]
       }
     ],
-    faq: [
-      ["Low MOQ signifie-t-il toujours moins cher ?", "Pas toujours. Le cout depend du modele, du packaging, du logo, des certifications et du niveau de personnalisation."],
-      ["Logo custom et ODM complet sont-ils differents ?", "Oui. Le logo custom part souvent d'un modele existant, tandis que l'ODM complet implique plus de developpement."],
-      ["Quel est le meilleur choix pour debuter ?", "Pour beaucoup d'acheteurs, un modele existant avec logo et packaging personnalise est le chemin le plus rapide."]
+    "faq": [
+      [
+        "Peut-on regrouper plusieurs logos ?",
+        "Faites chiffrer chaque fichier et chaque emplacement. Demandez si le minimum porte sur le lot entier ou sur chaque série marquée."
+      ],
+      [
+        "Quel échantillon demander ?",
+        "Précisez si vous devez valider le son, le marquage ou l’ensemble prêt à vendre. Demandez une photo de référence et la liste des éléments encore provisoires."
+      ]
     ]
   },
   {
@@ -1013,94 +1080,95 @@ const articlePages = [
     ]
   },
   {
-    path: "fr/actualites/brief-usine-ecouteurs-oem-odm/",
-    title: "Devis écouteurs OEM/ODM : modèle de brief usine | iSoud",
-    description:
-      "Demandez un devis d'écouteurs OEM/ODM : modèle de brief, couleur, Logo, packaging, quantité et validation des échantillons avec Lisa Li chez iSoud.",
-    h1: "Devis écouteurs OEM/ODM : préparer un brief usine comparable",
-    eyebrow: "Guide d'achat OEM/ODM",
-    heroImage: "/assets/images/company-detail.png",
-    heroAlt: "Présentation iSoud pour préparer une demande d'écouteurs OEM/ODM",
-    summary:
-      "Vous recherchez une usine d'écouteurs personnalisés pour une marque européenne ou américaine ? Séparez le modèle de base, les options de marque et les points à valider sur échantillon. Vous pourrez comparer des offres portant sur le même projet, sans confondre prix du produit et coût de personnalisation.",
-    datePublished: "2026-06-09",
-    dateModified: "2026-10-06",
-    sections: [
+    "path": "fr/actualites/brief-usine-ecouteurs-oem-odm/",
+    "datePublished": "2026-06-09",
+    "heroImage": "/assets/images/company-detail.png",
+    "lang": "fr",
+    "title": "Demande de devis OEM pour écouteurs : modèle à copier | iSoud",
+    "h1": "Demande de devis OEM pour écouteurs : modèle à copier",
+    "description": "Préparez un devis comparable pour vos écouteurs OEM ou ODM avec un exemple de message, des coûts séparés et une fiche de validation du premier lot.",
+    "eyebrow": "Achats / Devis OEM et ODM",
+    "heroAlt": "Demande de devis OEM pour écouteurs : modèle à copier",
+    "summary": "Pour comparer deux devis, envoyez la même référence, la même répartition par couleur et la même destination. Demandez ensuite une ligne par option. Vous verrez immédiatement si le prix comprend le marquage, les accessoires et la boîte.",
+    "dateModified": "2026-12-16",
+    "sections": [
       {
-        title: "Commencer simplement, puis préciser le besoin",
-        body: [
-          "Chez iSoud, marque de Dongguan Yuanshengpai Electronic Technology Co., Ltd., Lisa Li est l'interlocutrice pour les demandes OEM/ODM. Le formulaire demande seulement un nom et un e-mail ; les détails ci-dessous sont facultatifs au premier contact.",
-          "Si une quantité, une configuration ou un calendrier reste inconnu, indiquez « à discuter ». Une première demande n'est ni une commande ferme ni une confirmation de faisabilité."
+        "title": "Un message à adapter pour Lisa Li",
+        "body": [
+          "Bonjour Lisa, notre société [nom] prépare des écouteurs pour [usage, pays et canal de vente]. Nous avons retenu [référence ou lien]. Nous prévoyons [quantité] paires, réparties entre [couleurs et volumes], avec une livraison souhaitée à [lieu, date].",
+          "Merci de chiffrer séparément la version standard et la version avec [logo, finition, boîte]. Pour chaque offre, précisez le minimum par variante, les frais de préparation, le contenu de l’échantillon et le délai après validation. Merci de signaler toute modification technique nécessaire.",
+          "Dans le formulaire iSoud, renseignez les champs entreprise, produit, quantité et message. Relisez le brouillon, puis envoyez-le depuis votre messagerie. Si le modèle reste à choisir, décrivez l’usage prévu."
         ],
-        bullets: [
-          "Produit : référence ou lien du modèle, par exemple Air31 TWS Earbuds, et usage prévu.",
-          "Marché : pays de vente et canal, par exemple retail, boutique en ligne ou cadeau de marque.",
-          "Volumes : quantité du premier lot et réassort envisagé, sans supposer un minimum de commande.",
-          "Personnalisation : couleur, emplacement du Logo, boîte et notice ; distinguez les éléments indispensables des options.",
-          "Planning : date cible de lancement, temps disponible pour les échantillons et adresse de livraison envisagée."
+        "featureLinks": [
+          [
+            "/fr/contact/#inquiry",
+            "Préparer un e-mail pour Lisa Li",
+            "Indiquez votre entreprise, le modèle, la quantité et les points à confirmer."
+          ]
         ]
       },
       {
-        title: "Couleur, Logo, packaging : demander des lignes de devis séparées",
-        body: [
-          "Un même nom de modèle ne suffit pas à comparer deux offres. Demandez quelle configuration sert de base au devis et quelles options modifient le prix, la quantité minimale ou le délai. Les possibilités dépendent du modèle et du projet ; elles doivent être confirmées par écrit."
+        "title": "Comparer les réponses ligne par ligne",
+        "table": [
+          [
+            "Produit",
+            "Référence, version électronique, accessoires et quantité par couleur. Indiquer les différences entre la fiche et le devis."
+          ],
+          [
+            "Marquage",
+            "Fichier du logo, dimensions, emplacement, technique et coût de préparation par variante."
+          ],
+          [
+            "Emballage",
+            "Boîte, insert, câble, notice et langues. Identifier les éléments facturés à part."
+          ],
+          [
+            "Livraison",
+            "Devise, durée de validité, lieu convenu, frais de transport et événement qui déclenche le délai."
+          ]
         ],
-        bullets: [
-          "Couleur : teinte de référence, finition et pièces concernées ; demander comment la couleur sera approuvée sur un échantillon physique.",
-          "Logo : fichier vectoriel, zone et dimensions ; demander un aperçu de placement avant validation.",
-          "Packaging : format, insert, accessoires, fichiers d'impression et langues de la notice ; demander ce qui est inclus dans le prix.",
-          "Configuration produit : décrire l'usage attendu et demander la fiche du modèle exact, les options réalisables et la méthode de vérification proposée.",
-          "Coûts : séparer produit, personnalisation, échantillons, éventuels frais de préparation et transport ; demander la durée de validité de l'offre."
-        ],
-        featureLinks: [
-          ["/fr/oem-odm-earbuds/", "Options OEM/ODM", "Comparer personnalisation d'un modèle existant et développement spécifique."],
-          ["/fr/actualites/packaging-personnalise-ecouteurs-b2b/", "Préparer le packaging", "Compléter le brief avec les éléments de la boîte et de la notice."]
+        "featureLinks": [
+          [
+            "/fr/actualites/low-moq-earbuds-logo-custom/",
+            "Calculer le minimum par couleur",
+            "Répartir un premier lot entre deux variantes."
+          ],
+          [
+            "/fr/actualites/ecouteurs-open-ear-tendance/",
+            "Comparer les formes ouvertes",
+            "Décrire le port du clip ou du bandeau dans le brief."
+          ]
         ]
       },
       {
-        title: "Modèle de demande à reprendre dans votre message",
-        body: [
-          "Bonjour Lisa, nous préparons une gamme d'écouteurs pour notre marque. Modèle ou lien : [à préciser]. Pays de vente : [pays]. Premier lot envisagé : [quantité ou à discuter].",
-          "Nous souhaitons étudier [couleur], [Logo] et [packaging]. Merci de distinguer le produit de base, les options et les frais d'échantillonnage, puis de préciser les quantités minimales et délais proposés pour chaque option.",
-          "Avant production, nous souhaitons convenir du modèle d'échantillon, des éléments à approuver et de la fiche produit retenue. Notre date cible est [date ou à discuter]. Vous pouvez me recontacter à [e-mail]."
+        "title": "Que valide le premier échantillon ?",
+        "body": [
+          "Exemple : un écouteur noir sans logo peut convenir pour écouter une voix et vérifier les commandes. La couleur finale, le logo et la boîte restent à approuver. Inscrivez chaque réserve à côté de la référence de l’échantillon et nommez la personne qui pourra la lever.",
+          "Demandez une nouvelle version du devis si une option change le minimum ou la date. Conservez le devis retenu, les photos de l’échantillon signé et le fichier d’impression dans le même dossier."
         ],
-        featureLinks: [
-          ["/fr/contact/#inquiry", "Préparer ma demande pour Lisa Li", "Formulaire français/anglais : nom et e-mail obligatoires, détails et brief facultatifs."]
-        ]
-      },
-      {
-        title: "Avant le lot : figer ce que l'échantillon doit valider",
-        body: [
-          "Demandez si l'échantillon proposé montre uniquement le modèle standard ou inclut déjà votre couleur, votre Logo et votre boîte. Un échantillon standard ne constitue pas une validation du packaging final ou d'une configuration différente.",
-          "La documentation officielle Alibaba recommande de consigner des spécifications mesurables et les validations dans la commande. Les points ci-dessous sont une checklist de préparation ; ils ne constituent pas une promesse de performance ou de protection pour une commande particulière."
-        ],
-        bullets: [
-          "Identifier le modèle et la version de configuration retenus, puis noter les écarts encore ouverts.",
-          "Approuver couleur, placement du Logo, boîte, insert, notice et accessoires concernés.",
-          "Convenir des contrôles et critères d'acceptation applicables au projet avec le fournisseur.",
-          "Faire confirmer par écrit prix, quantité, délai et changements avant de lancer le lot."
-        ],
-        featureLinks: [
-          ["https://seller.alibaba.com/id/trade-on-alibaba", "Référence : documenter les exigences d'une commande", "Guide officiel Alibaba, publié le 31 juillet 2026 ; vérifier les conditions de la commande concernée."]
-        ]
-      },
-      {
-        title: "Relier votre brief au bon produit iSoud",
-        body: [
-          "Pour un projet Air31, envoyez le lien de la fiche que vous avez consultée à Lisa Li : cela évite de discuter de variantes différentes sous le même nom. Les prix, caractéristiques et options de personnalisation affichés doivent être reconfirmés pour votre quantité et votre configuration."
-        ],
-        featureLinks: [
-          [air31ProductLinks[0], "Air31 : fiche Alibaba 1601722937313", "Référence produit à joindre à votre demande de couleur, Logo ou packaging."],
-          [air31ProductLinks[1], "Air31 TWS : fiche Alibaba 1601661382307", "Autre fiche Air31 ; préciser laquelle correspond à votre projet."],
-          [alibabaUrl, "Boutique officielle iSoud sur Alibaba", "Consulter les modèles et poursuivre la discussion produit sur le canal officiel."]
+        "featureLinks": [
+          [
+            "/fr/actualites/packaging-personnalise-ecouteurs-b2b/",
+            "Vérifier le dossier d’impression",
+            "Préparer les fichiers de la boîte et de la notice."
+          ],
+          [
+            "/fr/actualites/reassort-ecouteurs-oem-configuration/",
+            "Préparer le réassort",
+            "Identifier les modifications depuis la dernière validation."
+          ]
         ]
       }
     ],
-    faq: [
-      ["Faut-il connaître toutes les spécifications avant de contacter l'usine ?", "Non. Un nom et un e-mail suffisent pour commencer chez iSoud. Ajoutez le modèle, le pays et les personnalisations déjà décidées ; les autres points peuvent rester à discuter."],
-      ["La couleur, le Logo et le packaging ont-ils la même quantité minimale ?", "Pas nécessairement. Demandez une confirmation distincte pour chaque option et pour la combinaison retenue ; aucun minimum universel n'est annoncé dans ce guide."],
-      ["Un échantillon standard valide-t-il ma version personnalisée ?", "Non. Faites préciser les éléments effectivement représentés, puis approuvez séparément les changements de couleur, de Logo, de boîte ou de configuration."],
-      ["Où envoyer mon brief OEM/ODM ?", `Utilisez le formulaire français/anglais de la page Contact ou l'e-mail prérempli vers ${contact.email}. Si l'envoi web est indisponible, l'e-mail doit être envoyé depuis votre application. Lisa Li est également joignable via la boutique Alibaba officielle iSoud.`]
+    "faq": [
+      [
+        "Que faire si le volume est encore incertain ?",
+        "Proposez deux volumes indicatifs et demandez au fournisseur quelles options changent entre les deux."
+      ],
+      [
+        "Quand demander une étude ODM ?",
+        "Si la forme, une commande ou une fonction doit changer, joignez un croquis et décrivez le résultat attendu. Demandez quelles étapes de développement sont nécessaires."
+      ]
     ]
   },
   {

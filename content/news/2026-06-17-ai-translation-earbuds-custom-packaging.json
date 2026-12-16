@@ -25,6 +25,18 @@
         "A realistic feature claim strategy: avoid exaggerated AI promises that cannot be supported by the product or app.",
         "A packaging workflow: box structure, manual, barcode, QR code, insert card and regional language requirements.",
         "A factory communication process: sample confirmation, MOQ, timeline, quality checks and shipment preparation."
+      ],
+      "featureLinks": [
+        [
+          "/fr/actualites/on-device-ai-earbuds-personalized-hearing-oem/",
+          "Check which features work offline",
+          "Document where each processing step runs."
+        ],
+        [
+          "/fr/actualites/app-connected-smart-earbuds-oem/",
+          "Plan the app handover",
+          "Agree who maintains each version after launch."
+        ]
       ]
     },
     {

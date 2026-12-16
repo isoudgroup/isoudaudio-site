@@ -1542,6 +1542,27 @@ export const catalogProducts = [
     }
   },
   {
+    "sampleReview": {
+      "zh": {
+        "modified": "2026-12-16",
+        "title": "S-IE-006 样品怎么验收",
+        "lead": "寄样前请注明目标手机、常用通话软件和游戏名称。收到样品后，记录样品编号、固件版本与耳塞尺寸，方便工程团队复现差异。",
+        "rows": [
+          [
+            "听音降噪",
+            "在同一房间保持风扇位置和转速不变，佩戴同一副耳塞，分别试听开启和关闭 ANC 时的低频噪声。记录左右耳差异，重新佩戴后再比较。"
+          ],
+          [
+            "通话拾音",
+            "用同一部手机、同一款通话软件，在安静和有背景人声的环境中各读一遍订单编号。请通话另一端写下听到的数字，标出漏字和断音的位置。"
+          ],
+          [
+            "游戏与续航",
+            "选同一款游戏和同一段画面，对比普通模式与游戏模式下的声画同步。目录标注的 4–5 小时未区分模式，确认包装文案前，请按计划销售的配置另测续航。"
+          ]
+        ]
+      }
+    },
     "model": "S-IE-006",
     "sourceModel": "D-101ANC",
     "slug": "s-ie-006-tws-earbuds",
@@ -1605,7 +1626,7 @@ export const catalogProducts = [
       "pt": "ANC Fones TWS",
       "ru": "ANC Наушники TWS",
       "ar": "ANC سماعات TWS",
-      "zh": "ANC TWS 真无线耳机"
+      "zh": "S-IE-006 主动降噪真无线耳机"
     },
     "description": {
       "en": "S-IE-006 · ANC TWS earbuds. 13 mm · ANC + ENC. Explore this audio platform for your next branded product. Review fit, sound and finish with a sample before agreeing on production.",
@@ -1614,7 +1635,7 @@ export const catalogProducts = [
       "pt": "S-IE-006 · ANC Fones TWS. 13 mm · ANC + ENC. Explore esta plataforma de áudio para o seu próximo produto de marca. Avalie ajuste, som e acabamento em uma amostra antes de acordar a produção.",
       "ru": "S-IE-006 · ANC Наушники TWS. 13 mm · ANC + ENC. Рассмотрите эту аудиоплатформу для следующего продукта вашего бренда. Оцените посадку, звук и отделку по образцу до согласования производства.",
       "ar": "S-IE-006 · ANC سماعات TWS. 13 mm · ANC + ENC. استكشف هذه المنصة الصوتية لمنتج علامتك القادم. راجع الملاءمة والصوت والتشطيب باستخدام عينة قبل الاتفاق على الإنتاج.",
-      "zh": "S-IE-006 · ANC TWS 真无线耳机. 13 mm · ANC + ENC. 从这款音频平台出发，规划下一款品牌产品。量产方案确定前，通过样品评估佩戴、声音与表面工艺。"
+      "zh": "S-IE-006 配备 13 mm 单元，目录列有 ANC、ENC 和游戏模式。品牌打样时，可分别验证听音降噪、通话拾音和游戏响应，再确定包装卖点。"
     },
     "specs": {
       "en": [
@@ -19494,6 +19515,27 @@ export const catalogProducts = [
     }
   },
   {
+    "sampleReview": {
+      "en": {
+        "modified": "2026-12-16",
+        "title": "What to check on the S-NB-004 sample",
+        "lead": "Send a short playlist with your brief. Ask for a sample labeled with its battery capacity and firmware revision so that the team writing the instructions can repeat your checks.",
+        "rows": [
+          [
+            "Card and files",
+            "Ask which card type, capacity, file system and audio formats the sample supports. Load two folders with numbered tracks. With the phone disconnected, record the first track played and the order after a restart."
+          ],
+          [
+            "Playback controls",
+            "Start a track from the card, switch to wireless audio and switch back. Record which button changes the source and whether the previous track resumes. Use that sequence in the quick-start guide."
+          ],
+          [
+            "Battery selection",
+            "The catalogue lists 400 and 500 mAh and one 40 h playback figure. Ask which combination was measured. Compare card and wireless playback at the same volume on the quoted battery before printing a runtime."
+          ]
+        ]
+      }
+    },
     "model": "S-NB-004",
     "sourceModel": "D-759B",
     "slug": "s-nb-004-neckband-earphones",
@@ -19532,7 +19574,7 @@ export const catalogProducts = [
       }
     },
     "titles": {
-      "en": "Wireless neckband earphones",
+      "en": "Neckband earphones with memory-card playback",
       "fr": "Écouteurs sans fil tour de cou",
       "es": "Auriculares inalámbricos de cuello",
       "pt": "Fones sem fio com arco de pescoço",
@@ -19541,7 +19583,7 @@ export const catalogProducts = [
       "zh": "无线颈挂式耳机"
     },
     "description": {
-      "en": "S-NB-004 · Wireless neckband earphones. 14 mm · Memory-card playback. Explore this audio platform for your next branded product. Review fit, sound and finish with a sample before agreeing on production.",
+      "en": "S-NB-004 pairs a 14 mm driver with memory-card playback. For a private-label order, confirm the card format and battery fitted to the sample before approving the box.",
       "fr": "S-NB-004 · Écouteurs sans fil tour de cou. 14 mm · Lecture sur carte mémoire. Explorez cette plateforme audio pour votre prochain produit de marque. Évaluez le confort, le son et la finition sur échantillon avant de convenir de la production.",
       "es": "S-NB-004 · Auriculares inalámbricos de cuello. 14 mm · Reproducción desde tarjeta. Explora esta plataforma de audio para tu próximo producto de marca. Evalúa ajuste, sonido y acabado con una muestra antes de acordar la producción.",
       "pt": "S-NB-004 · Fones sem fio com arco de pescoço. 14 mm · Reprodução por cartão. Explore esta plataforma de áudio para o seu próximo produto de marca. Avalie ajuste, som e acabamento em uma amostra antes de acordar a produção.",

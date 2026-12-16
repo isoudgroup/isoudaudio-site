@@ -41,6 +41,13 @@
         "Check left-only, right-only and two-earbud use when the model supports them.",
         "Confirm call controls, microphone selection and media-resume behavior.",
         "Freeze the approved firmware version before mass-production artwork is finalized."
+      ],
+      "featureLinks": [
+        [
+          "/fr/actualites/low-latency-usb-c-dongle-earbuds-oem/",
+          "Check a USB-C receiver with voice chat",
+          "Record the active microphone and playback path after reconnecting."
+        ]
       ]
     },
     {
