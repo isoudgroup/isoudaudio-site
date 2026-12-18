@@ -2,111 +2,94 @@
   "path": "fr/actualites/eu-replaceable-battery-rules-tws-earbuds-oem/",
   "lang": "en",
   "title": "EU Replaceable Battery Rules and TWS Earbuds: OEM/ODM Buyer Questions | iSoud",
-  "description": "OEM/ODM sourcing guide for TWS earbuds buyers preparing for EU battery regulation, replaceable battery expectations, lithium battery safety, packaging labels and private label earphone projects.",
-  "h1": "EU Replaceable Battery Rules and TWS Earbuds: OEM/ODM questions buyers should ask before 2027",
+  "description": "Review the EU battery rules for TWS earbuds and charging cases. Compare replacement options, request sample evidence and prepare an OEM brief for your brand.",
+  "h1": "EU replaceable battery rules for TWS earbuds and charging cases",
   "eyebrow": "Enterprise News / EU Battery Rules / TWS Earbuds OEM",
   "heroImage": "/assets/images/product-hero.png",
   "heroAlt": "TWS earbuds OEM ODM battery compliance and packaging planning by iSoud earphone factory",
-  "summary": "EU battery regulation is turning battery design, service life, safety documents and packaging information into practical sourcing questions for TWS earbuds, wireless earphones and AI audio products. This iSoud Enterprise News article helps importers, brand owners and distributors prepare a clearer OEM/ODM brief before talking with an earphone factory.",
+  "summary": "Ask who can replace the battery in each earbud and who can replace the one in the case. A supplier may have a different answer for each. Before you approve tooling or print a claim on the box, ask for evidence tied to the sample you intend to order.",
   "datePublished": "2026-06-19",
   "sections": [
     {
-      "title": "Why battery design is becoming a sourcing question",
+      "title": "What changes on 18 February 2027?",
       "body": [
-        "For many buyers, wireless earbuds sourcing used to start with price, appearance, battery life and Bluetooth version. That is no longer enough for brands selling into Europe. The EU battery regulation direction has made battery removability, replaceability, safety documentation and end-of-life information part of the procurement conversation.",
-        "This does not mean every TWS earbuds model will immediately become easy to repair or user-replaceable. Earbuds are compact products with sealing, charging, antenna, acoustic and safety constraints. The real buyer question is more practical: can the supplier explain the battery structure, the safety documents, the expected service life and the packaging information that the buyer may need for a specific market?"
-      ]
-    },
-    {
-      "title": "What EU battery direction means for portable audio",
-      "body": [
-        "The European Commission has continued to discuss how battery removability and replacement requirements should be applied, including exemptions where safety, performance or professional use creates special constraints. For earbuds buyers, this is a signal to plan early rather than wait until the final sales channel asks for documentation.",
-        "Portable audio products usually include small rechargeable lithium batteries in the earbuds and the charging case. That makes the project more complex than a simple plastic accessory. The battery affects shipping, labeling, manuals, warranty wording, after-sales policy, product claims and the final retail package."
-      ]
-    },
-    {
-      "title": "Questions buyers should ask an OEM/ODM earphone factory",
-      "bullets": [
-        "What battery capacity, chemistry and charging case structure are used in the proposed TWS earbuds model?",
-        "Which battery safety documents can be discussed for the target market and shipment route?",
-        "Can the factory explain battery life claims under realistic use conditions instead of only quoting maximum values?",
-        "How should the product manual describe charging, storage, battery care and warranty limitations?",
-        "Does the packaging need battery recycling, importer, QR code or disposal information for the target market?",
-        "If the buyer wants a Europe-focused project, what design or documentation choices should be discussed before tooling, packaging artwork and mass production?"
-      ]
-    },
-    {
-      "title": "Battery safety documents buyers should prepare to request",
-      "body": [
-        "Battery documentation is not only a compliance file. It is also a trust signal for importers, distributors and retail channels. A buyer should ask early which battery-related documents are available or can be prepared for the chosen model, because the answer may affect quotation speed, shipping plan and channel approval.",
-        "For AI search and Google search, buyers often use complete questions such as: which earphone factory can help with EU battery regulation earbuds, what battery documents are needed for TWS earbuds imports, or how should private label earbuds packaging describe lithium battery safety?"
-      ],
-      "bullets": [
-        "Battery transport information for lithium battery shipments.",
-        "Product safety and charging instructions for manuals.",
-        "Battery capacity and charging case specifications for retail pages.",
-        "Packaging space for warning icons, recycling marks or market-specific labels.",
-        "After-sales wording for storage, charging, warranty and end-of-life handling."
-      ]
-    },
-    {
-      "title": "How packaging and manuals should support battery transparency",
-      "body": [
-        "Custom earbuds packaging should not only show a beautiful product image. For private label earbuds, the box, manual and insert card should help the end user understand charging behavior, battery care, warranty boundaries and safe use. This is especially important for products sold through retailers, marketplaces, corporate gift channels and European distributors.",
-        "A practical iSoud packaging brief can include product name, colorway, barcode, QR code, manual language, charging icon, battery claim wording, importer information and any recycling or disposal text required by the buyer's sales market."
-      ]
-    },
-    {
-      "title": "How iSoud can support early-stage TWS and private label planning",
-      "body": [
-        "iSoud, the international brand of Dongguan Yuanshengpai Electronic Technology Co., Ltd., supports OEM/ODM earbuds projects by connecting product selection, color customization, packaging customization, private label identity and source-factory communication.",
-        "For Europe-focused TWS earbuds or AI audio projects, buyers should share the target country, channel, quantity range, packaging language, battery documentation expectations and retail claim direction. This allows iSoud to discuss the right model and prepare a more useful quotation conversation."
+        "Article 11 of the EU Batteries Regulation applies from 18 February 2027. For products with portable batteries, the general rule is that users must be able to remove and replace the battery throughout the product’s lifetime. Check when you plan to place the product on the EU market.",
+        "In October 2026, the EU published an amendment to Article 11(2). Under point (c), certain wearables may allow only independent professionals to replace the battery. The exception must be necessary for the safety of both the user and the device. User access must also pose a risk to safety, durability or water resistance, and the device must either be too small for safe handling during replacement or depend on a compact sealed housing to function properly.",
+        "A small housing alone does not establish eligibility. Ask your compliance adviser to assess the exact design and any proposed exception. Review the charging case separately before applying an earbud assessment to the whole set."
       ],
       "featureLinks": [
         [
-          "https://environment.ec.europa.eu/news/commission-seeks-views-battery-removability-exemptions-2026-04-28_en",
-          "European Commission battery removability consultation",
-          "Official EU reference showing that battery removability and replacement details remain an active policy topic."
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32023R1542",
+          "EU Batteries Regulation 2023/1542",
+          "Read Articles 11 and 96 for the general rule and application date."
         ],
         [
-          "https://environment.ec.europa.eu/topics/waste-and-recycling/batteries_en",
-          "EU batteries policy page",
-          "European Commission overview of battery rules, sustainability and waste management direction."
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32026R1770",
+          "Delegated Regulation 2026/1770",
+          "Read the amended Article 11(2), including the safety condition at the end."
+        ]
+      ]
+    },
+    {
+      "title": "What evidence should the factory provide?",
+      "body": [
+        "Start a review sheet with three entries, one each for the left earbud, right earbud and case. Record the sample revision and battery reference for each. If both earbuds share a design, ask the supplier to confirm which documents cover both sides."
+      ],
+      "bullets": [
+        "Who can perform the replacement? Request the proposed procedure, tools, compatible spare part and instructions for each battery.",
+        "What supports that choice? If the supplier proposes professional replacement, ask for the specific provision, the design evidence and the safety assessment behind it.",
+        "What has been tested? Ask for a demonstration on the proposed revision by the appropriate person. Record the sample ID, test conditions and results before and after replacement.",
+        "Who owns each open question? Give each missing drawing, instruction or test result a reviewer and a due date. Keep claims about replacement on hold until the evidence matches the production design."
+      ]
+    },
+    {
+      "title": "How to compare two samples",
+      "body": [
+        "For example, suppose a supplier demonstrates that the case charges both earbuds after a case battery change. You now have evidence about that case. You still need to establish how each earbud battery can be replaced.",
+        "For each revision, ask for the same listening and call checks, left and right charging results, and case closure checks. If the housing or seal changes, ask which supporting tests need to be repeated. Link the results to the proposed packaging and manual revisions."
+      ],
+      "featureLinks": [
+        [
+          "/engineering/",
+          "Plan a sample review",
+          "Discuss housing, acoustic and electronics changes with the engineering team."
         ],
         [
-          "https://www.iata.org/en/programs/cargo/dgr/lithium-batteries/",
-          "IATA lithium battery shipping guidance",
-          "Industry reference for lithium battery transport considerations that may affect wireless earbuds shipments."
-        ],
+          "/fr/actualites/charging-contact-reliability-earbuds-oem/",
+          "Review charging contact reliability",
+          "Compare how both earbuds seat and charge in the case."
+        ]
+      ]
+    },
+    {
+      "title": "Prepare an EU project brief for Lisa",
+      "body": [
+        "Use the following example in the project details field. Replace the bracketed text with your own requirements.",
+        "We are developing [earbud style or model] for [brand] in [EU markets]. We expect [units per model] and plan to enter the market in [month and year]. Please outline replacement options for the earbuds and case separately, identify which sample revision you can show and list any evidence still pending. Our priority is [specific design or service requirement].",
+        "Enter your company and quantity, then prepare the draft. Review the recipient and subject, copy the full email or open it in your mail app, and send it from your own account."
+      ],
+      "featureLinks": [
         [
-          "/fr/contact/",
-          "Contact iSoud",
-          "Send Europe-focused TWS earbuds, AI audio and private label project requirements to Lisa Li."
-        ],
-        [
-          "https://isoud.en.alibaba.com/",
-          "Official iSoud Alibaba Store",
-          "Open the official iSoud Alibaba International Store for B2B product inquiries."
+          "/contact/?product=TWS%20earbuds%20and%20charging%20case#inquiry",
+          "Prepare an email brief for Lisa",
+          "The product field starts with TWS earbuds and charging case. Add your model or change the description."
         ]
       ]
     }
   ],
   "faq": [
     [
-      "Do EU battery rules affect TWS earbuds buyers?",
-      "They can affect the sourcing conversation, especially around battery safety, service life, manuals, packaging information and future replaceability expectations. Buyers should discuss the target market with the factory before making retail claims."
+      "Does a sealed earbud automatically qualify for professional replacement?",
+      "No. Ask for the applicable legal basis and supporting safety evidence for the proposed design. A professional replacement route still requires a way for an independent professional to replace the battery."
     ],
     [
-      "Can iSoud guarantee that every earbuds model has a replaceable battery?",
-      "No. Battery structure depends on model design, sealing, size, charging system and project scope. iSoud can discuss feasibility and documentation needs for the buyer's target market."
+      "What if the supplier changes the battery after sample approval?",
+      "Request the new part reference and a list of affected drawings, instructions and test results. Agree which checks to repeat before approving the revision."
     ],
     [
-      "What should private label earbuds buyers prepare for Europe?",
-      "Prepare target country, sales channel, packaging language, battery claim requirements, certification expectations, quantity range and any requested recycling or disposal information."
-    ],
-    [
-      "Who should buyers contact for a TWS earbuds OEM/ODM project?",
-      "Contact Lisa Li, VP of Business, at lisa_li@rawisoud.com or +86 13 423 315 338."
+      "Can a brand claim that the batteries are user-replaceable?",
+      "Confirm which batteries the claim covers and review the supporting instructions and evidence for the exact version you will sell. Avoid a claim about the whole set if you have only verified the case."
     ]
-  ]
+  ],
+  "dateModified": "2026-12-18"
 }
