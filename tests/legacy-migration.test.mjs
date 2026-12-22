@@ -18,3 +18,17 @@ test('retired pages are absent from publication and sitemap; replacements exist'
  assert.equal(currentHref('/fr/produits/ecouteurs-traducteurs-ia/'),'/fr/produits/');
  assert.equal(currentHref('https://other.example/fr/rss/'),'https://other.example/fr/rss/');
 });
+
+test('Buying guides keep project links in the article language and route buyers through the brief', async () => {
+ const {pages}=await import('../tools/legacy-content.mjs');
+ for(const page of pages.filter(p=>p.isArticle)){
+  const html=fs.readFileSync('dist/'+page.path+'index.html','utf8');
+  const article=html.match(/<article class="article">([\s\S]*?)<\/article>/)?.[1];
+  assert.ok(article,page.path);
+  const lang=html.match(/<html lang="([^"]+)"/)[1];
+  if(lang==='en') assert.doesNotMatch(article,/href="\/fr\/contact\//,page.path);
+  if(lang==='fr') assert.doesNotMatch(article,/href="\/contact\//,page.path);
+  assert.ok(article.includes('href="'+(lang==='en'?'/':'/'+lang+'/')+'contact/'),page.path);
+  assert.ok(!article.includes('lisa_li@rawisoud.com'),page.path);
+ }
+});

@@ -1375,7 +1375,34 @@ pages.push({
   ]
 });
 
-pages.push(...articlePages.map((page) => ({ ...page, isArticle: true })));
+// Historical English guides also live under /fr/actualites/. Route their
+// project links by article language, keeping any model or section parameters.
+function projectLinks(page) {
+  const lang = page.lang || "fr";
+  const sections = page.sections?.map(section => {
+    if (lang !== "en" || !section.featureLinks) return section;
+    return {
+      ...section,
+      featureLinks: section.featureLinks.map(([href, ...label]) => [
+        href.replace(/^\/fr\/contact\/(?=[?#]|$)/, "/contact/"), ...label
+      ])
+    };
+  });
+  // Replace only legacy sales answers. Privacy contacts remain independent.
+  const faq = page.faq?.map(([question, answer]) => {
+    if (!answer.includes(contact.email)) return [question, answer];
+    if (lang === "en" && question.startsWith("Who should buyers contact")) {
+      return [question, "Contact Lisa Li using the project form below. Enter your company, product, estimated quantity and requirements. Review the draft and send it from your own email account."];
+    }
+    if (lang === "fr" && question.startsWith("Qui contacter")) {
+      return [question, "Pour contacter Lisa Li, utilisez le formulaire de projet ci-dessous. Indiquez votre entreprise, le produit, la quantité estimée et vos besoins. Relisez le brouillon puis envoyez-le depuis votre messagerie."];
+    }
+    return [question, answer];
+  });
+  return { ...page, sections, faq, isArticle: true };
+}
+
+pages.push(...articlePages.map(projectLinks));
 
 
 function readJsonFile(filePath) {
