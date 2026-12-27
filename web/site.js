@@ -267,6 +267,16 @@
     const body = byId('draft-body');
     const status = byId('form-status');
     let fullDraft = '';
+    const projectTypes = {
+      oem: 'OEM customization',
+      packaging: 'Private label and packaging',
+      collaboration: 'Brand collaboration',
+      odm: 'ODM development',
+      guidance: 'Model selection'
+    };
+    const typeField = form.elements.namedItem('projectType');
+    const requestedType = params.get('type');
+    if (typeField && Object.prototype.hasOwnProperty.call(projectTypes, requestedType)) typeField.value = requestedType;
     const model = params.get('product') || params.get('model');
     if (model) form.elements.product.value = model.trim().slice(0, 120);
 
@@ -284,9 +294,10 @@
       for (const field of form.querySelectorAll('input, textarea')) field.value = field.value.trim();
       if (!form.reportValidity()) { invalidate(); return; }
       const get = name => form.elements.namedItem(name).value;
-      const subject = 'iSoud OEM project: ' + get('product') + ' | ' + get('company');
+      const project = projectTypes[typeField?.value] || projectTypes.oem;
+      const subject = 'iSoud ' + project + ' | ' + get('product') + ' | ' + get('company');
       const lines = ['Hello Lisa,', '', 'I would like to discuss the following project with iSoud.', '',
-        'Brand / company: ' + get('company'), 'Product / platform: ' + get('product'),
+        'Project type: ' + project, 'Brand / company: ' + get('company'), 'Model or intended use: ' + get('product'),
         'Estimated units per model: ' + get('quantity')];
       if (get('country')) lines.push('Target market: ' + get('country'));
       lines.push('', get('message'), '', 'Best regards,', get('name') || get('company'));
@@ -297,7 +308,7 @@
       byId('draft-address').textContent = recipient;
       byId('draft-subject').textContent = subject;
       byId('email-brief').href = 'mailto:' + recipient + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
-      const chat = 'Hello Lisa, I am contacting you from ' + get('company') + ' about ' + get('product') + ' (' + get('quantity') + ' units per model).';
+      const chat = 'Hello Lisa, I am contacting you from ' + get('company') + ' about ' + project + ' for ' + get('product') + ' (' + get('quantity') + ' units per model).';
       byId('brief-whatsapp').href = 'https://wa.me/85264668976?text=' + encodeURIComponent(chat);
       panel.hidden = false;
       byId('draft-heading').focus();

@@ -46,12 +46,80 @@ for(const [l,c] of Object.entries(copy))c.categories.push(...specialistCategorie
 for(const [l,c] of Object.entries(copy)) c.categories[7]=catalogCopy[l].neck;
 
 Object.assign(copy.en, {
-  hero: ['Headphone OEM & ODM', 'for independent brands'],
-  sub: 'Develop over-ear, open-ear or sports audio for your brand. Start with your target market, product direction and expected quantity per model.',
-  intro: 'From a reference platform to a production brief',
-  introText: 'iSoud works with independent audio, sports and lifestyle brands. We typically focus on projects targeting 1,000–5,000 units per model per order. Share your use case and the changes you want to validate in a sample.',
-  servicesTitle: 'Custom headphone OEM and ODM options',
   engineeringTitle: 'Headphone product development and sample validation',
   factoryTitle: 'Headphone manufacturing and quality control in Dongguan',
   factoryBody: 'See the iSoud production and testing areas in the factory tour. When comparing factories, ask for the inspection criteria and sample records that apply to your exact product configuration.',
 });
+
+// Keep the same service indices for existing inbound links and translated pages.
+const brandProjects = {
+  en: {
+    hero: ["OEM headphones", "for your brand"],
+    sub: "Choose an over-ear, open-ear or sports model. Review your logo, colours and packaging on a sample before production.",
+    intro: "From your chosen model to a branded sample",
+    introText: "Start with an existing model and tell us how you want it to look, feel and fit into your range. If the changes need new engineering, we can assess an ODM project.",
+    servicesTitle: "OEM customization and packaging",
+    customization: ["OEM brand customization", "Choose a model and share your logo, colour references and packaging brief. Confirm the finish, box, insert and accessories on a sample."],
+    development: "ODM development on request",
+  },
+  fr: {
+    hero: ["Vos écouteurs", "en OEM"],
+    sub: "Choisissez un casque ou des écouteurs. Validez le logo, les couleurs et l’emballage sur un échantillon avant la production.",
+    intro: "Casques et écouteurs OEM à votre marque",
+    introText: "Partez d’un modèle existant. Si vos besoins exigent une nouvelle conception technique, nous pouvons étudier un projet ODM.",
+    servicesTitle: "Personnalisation OEM et emballage",
+    customization: ["Personnalisation OEM", "Indiquez le modèle, votre logo et vos références de couleur. Validez la finition, la boîte, le calage et les accessoires sur échantillon."],
+    development: "Développement ODM sur demande",
+  },
+  es: {
+    hero: ["Auriculares OEM", "para tu marca"],
+    sub: "Elige un modelo de diadema, abierto o deportivo. Revisa el logotipo, los colores y el embalaje en una muestra antes de la producción.",
+    intro: "Auriculares OEM con tu identidad de marca",
+    introText: "Parte de un modelo existente. Si los cambios requieren un nuevo diseño técnico, podemos evaluar un proyecto ODM.",
+    servicesTitle: "Personalización OEM y embalaje",
+    customization: ["Personalización OEM", "Indica el modelo, el logotipo y los colores de tu marca. Comprueba el acabado, la caja, la bandeja interior y los accesorios en una muestra."],
+    development: "Desarrollo ODM bajo pedido",
+  },
+  pt: {
+    hero: ["Fones OEM", "para sua marca"],
+    sub: "Escolha um modelo de arco, aberto ou esportivo. Confira o logotipo, as cores e a embalagem em uma amostra antes da produção.",
+    intro: "Fones de ouvido OEM com a sua marca",
+    introText: "Comece com um modelo existente. Se as mudanças exigirem um novo projeto de engenharia, podemos avaliar o desenvolvimento ODM.",
+    servicesTitle: "Personalização OEM e embalagem",
+    customization: ["Personalização OEM", "Indique o modelo, o logotipo e as cores da marca. Avalie o acabamento, a caixa, a bandeja interna e os acessórios em uma amostra."],
+    development: "Desenvolvimento ODM sob demanda",
+  },
+  ru: {
+    hero: ["Наушники OEM", "для брендов"],
+    sub: "Выберите полноразмерные, открытые или спортивные наушники. Проверьте логотип, цвета и упаковку на образце до начала производства.",
+    intro: "OEM-наушники под вашим брендом",
+    introText: "Начните с готовой модели. Если изменения требуют новой инженерной разработки, мы можем оценить проект ODM.",
+    servicesTitle: "Оформление и упаковка OEM-наушников",
+    customization: ["Выпуск под вашим брендом (OEM)", "Укажите модель, логотип и фирменные цвета. Согласуйте отделку, коробку, ложемент и аксессуары по образцу."],
+    development: "Разработка ODM по запросу",
+  },
+  ar: {
+    hero: ["سماعات OEM", "لعلامتك"],
+    sub: "اختر سماعات رأس أو سماعات مفتوحة أو رياضية. راجع الشعار والألوان والتغليف على عينة قبل بدء الإنتاج.",
+    intro: "تصنيع سماعات بعلامتك التجارية بنظام OEM",
+    introText: "ابدأ بطراز متاح. إذا احتاجت التعديلات إلى تصميم هندسي جديد، يمكننا تقييم مشروع تطوير بنظام ODM.",
+    servicesTitle: "تخصيص السماعات وتغليفها بنظام OEM",
+    customization: ["تخصيص السماعات بنظام OEM", "حدّد الطراز والشعار وألوان العلامة التجارية. راجع التشطيب والعلبة والقالب الداخلي والملحقات على عينة."],
+    development: "تطوير بنظام ODM عند الطلب",
+  },
+  zh: {
+    hero: ["品牌耳机", "OEM 定制"],
+    sub: "从头戴式、开放式或运动耳机中选款，打样确认品牌标识、配色与包装，再安排生产。",
+    intro: "从选款到品牌耳机样品",
+    introText: "从现有款式开始，告诉我们目标市场、使用场景和需要定制的细节。若涉及新的声学、结构或电子方案，可进一步评估 ODM 开发。",
+    servicesTitle: "耳机 OEM 定制与包装设计",
+    customization: ["OEM 品牌定制", "提供参考款式、品牌标识和色样，按样品确认表面工艺、彩盒、内托与配件。"],
+    development: "按需评估 ODM 开发",
+  },
+};
+for (const [language, {customization, development, ...page}] of Object.entries(brandProjects)) {
+  const c = copy[language];
+  Object.assign(c, page);
+  c.services[0] = customization;
+  c.services[1][0] = development;
+}

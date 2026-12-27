@@ -12,7 +12,7 @@ export function contactPage(l, c, hero, portrait, privacyPath, faq, lisa, phoneL
     const attrs = `name="${key}" maxlength="${limit}" ${required.has(key) ? 'required' : ''}`;
     const control = key === 'message' ? `<textarea ${attrs}></textarea>`
       : `<input ${attrs} type="${key === 'email' ? 'email' : 'text'}" autocomplete="${autofill || 'off'}">`;
-    return `<label class="form-field ${key === 'message' ? 'wide' : ''}"><span>${c.fields[i]} <em>${required.has(key) ? '* ' + c.required : c.optional}</em></span>${control}</label>`;
+    return `<label class="form-field ${key === 'message' ? 'wide' : ''}"><span>${key === 'product' ? t.modelLabel : c.fields[i]} <em>${required.has(key) ? '* ' + c.required : c.optional}</em></span>${control}</label>`;
   }).join('');
   return hero(l, t.title, t.intro, c.project) + `
     <section id="inquiry" class="section wrap contact-layout">
@@ -22,7 +22,12 @@ export function contactPage(l, c, hero, portrait, privacyPath, faq, lisa, phoneL
       <div>
         <noscript><p>${t.nojs}</p></noscript>
         <form id="project-form" method="post" hidden>
-          <div class="form-grid">${inputs}</div>
+          <div class="form-grid">
+            <label class="form-field wide"><span>${t.typeLabel}</span>
+              <select name="projectType">${Object.entries(t.types).map(([value, label]) => `<option value="${value}">${label}</option>`).join('')}</select>
+            </label>
+            ${inputs}
+          </div>
           <p class="small muted">${c.privacy} <a href="${privacyPath}">${c.legal} ↗</a></p>
           <button class="btn" type="submit">${t.generate}</button>
         </form>
