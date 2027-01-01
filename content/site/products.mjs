@@ -57,6 +57,35 @@ export const products = [
   },
   {
     "model": "S-OE-001",
+    "customization": {
+      "en": {
+        "modified": "2027-01-01",
+        "title": "How to review your OEM sample",
+        "lead": "Give each S-OE-001 sample a revision number. Use it on your fit notes, artwork and packaging photos so your team can see what to keep and what to change before production.",
+        "guide": {
+          "href": "/fr/actualites/open-ear-clip-on-earbuds-private-label-oem/",
+          "label": "Clip-on earbud sample checklist"
+        },
+        "items": [
+          [
+            "Clip fit",
+            "Have the same wearer walk with and without glasses. Note which ear needs adjustment and where the clip presses."
+          ],
+          [
+            "Case fit",
+            "Return each earbud to the case. If you need to move one to start charging, record the side and the adjustment."
+          ],
+          [
+            "Logo position",
+            "Ask which surfaces can carry your logo. Check a full-size proof against the sample and photograph the mark at the angle buyers will see it."
+          ],
+          [
+            "Retail box",
+            "Pack the case and accessories in the proposed tray. Close the box, reopen it and check whether the case has shifted or the tray hides the logo."
+          ]
+        ]
+      }
+    },
     "slug": "m162-clip-ear-open-ear-earbuds",
     "category": 1,
     "featured": true,

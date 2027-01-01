@@ -35,3 +35,22 @@ test('ANC runtime modes remain separate and conflicting source runtime is held b
  assert.ok(!gaming.specs.en.some(([label])=>label===catalogCopy.en.params.playback));
  assert.ok(catalogProducts.find(p=>p.model==='S-IE-015').specs.en.some(([label,value])=>label===catalogCopy.en.params.charge&&value==='0.5 h'));
 });
+
+test('The English clip-on sample guide and product both lead to a prefilled OEM brief',()=>{
+  const product=products.find(p=>p.model==='S-OE-001');
+  const route='/products/'+product.slug+'/';
+  const guide='/fr/actualites/open-ear-clip-on-earbuds-private-label-oem/';
+  const read=url=>fs.readFileSync('dist'+url+'index.html','utf8');
+  const detail=read(route), article=read(guide);
+  assert.match(article,/<html lang="en"/);
+  assert.ok(detail.includes('href="'+guide+'"'));
+  assert.ok(article.includes('href="'+route+'"'));
+  for(const html of [detail,article]){
+    assert.ok(html.includes('href="/contact/?product='+product.model+'#inquiry"'));
+  }
+  for(const lang of langs.filter(l=>l!=='en')){
+    const translated=read('/'+lang+route);
+    assert.ok(translated.includes('/contact/?product='+product.model+'#inquiry'));
+    assert.ok(!translated.includes(product.customization.en.lead));
+  }
+});
